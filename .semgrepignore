@@ -1,0 +1,12 @@
+# Semgrep default ignores (a custom file replaces the built-in defaults)
+.git/
+node_modules/
+build/
+dist/
+.next/
+vendor/
+*.min.js
+*.min.css
+
+# Third-party vendored library, not project code
+_legacy/js/jquery.js
